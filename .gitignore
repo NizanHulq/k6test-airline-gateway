@@ -1,0 +1,19 @@
+# Local environment (may contain credentials or URLs)
+k6.config.env
+k6.config.local.env
+.env
+.env.local
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependency caches
+node_modules/
+
+# Temp/output artifacts
+*.log
+*.tmp
+*.out
